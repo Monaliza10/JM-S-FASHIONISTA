@@ -1,0 +1,44 @@
+[BACKEND] 
+[BACKEND]    INFO  Server running on [http://127.0.0.1:8000].  
+[BACKEND] 
+[BACKEND]   Press Ctrl+C to stop the server
+[BACKEND] 
+[BACKEND]   2026-03-20 15:11:30 .............................................. ~ 0.26ms
+[FRONTEND] 
+[FRONTEND]   [32m[1mVITE[22m v7.3.1[39m  [2mready in [0m[1m683[22m[2m[0m ms[22m
+[FRONTEND] 
+[FRONTEND]   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[FRONTEND] [2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[BACKEND]   2026-03-20 15:11:33 /api/categories ............................ ~ 502.74ms
+[BACKEND]   2026-03-20 15:11:33 /api/me .................................... ~ 526.59ms
+[BACKEND]   2026-03-20 15:11:34 /storage/categories/TeYw6rj1BX9vampWgqrpoaMGu70EF4PtVpU4QP4c.jpg  ~ 0.58ms
+[BACKEND]   2026-03-20 15:11:34 /storage/categories/mFBDC0qHAnpfmlGkcsrEYqdxIdSJWM0gqLtLwlGF.jpg  ~ 1.33ms
+[BACKEND]   2026-03-20 15:11:34 /storage/categories/OnUdoaxW61rmFA79rpOPLXdIWvYQqu3ez7wxXG3o.jpg  ~ 1.97ms
+[BACKEND]   2026-03-20 15:12:39 /api/categories ............................ ~ 516.87ms
+[BACKEND]   2026-03-20 15:12:39 /api/me .......................................... ~ 1s
+[BACKEND]   2026-03-20 15:12:39 /storage/categories/TeYw6rj1BX9vampWgqrpoaMGu70EF4PtVpU4QP4c.jpg  ~ 0.46ms
+[BACKEND]   2026-03-20 15:12:39 /storage/categories/mFBDC0qHAnpfmlGkcsrEYqdxIdSJWM0gqLtLwlGF.jpg  ~ 1.14ms
+[BACKEND]   2026-03-20 15:12:39 /storage/categories/OnUdoaxW61rmFA79rpOPLXdIWvYQqu3ez7wxXG3o.jpg  ~ 1.79ms
+[BACKEND]   2026-03-20 15:14:11 /api/me ...................................... ~ 1.52ms
+[BACKEND]   2026-03-20 15:14:11 /api/categories ............................ ~ 555.88ms
+[BACKEND]   2026-03-20 15:14:12 /storage/categories/TeYw6rj1BX9vampWgqrpoaMGu70EF4PtVpU4QP4c.jpg  ~ 1.17ms
+[BACKEND]   2026-03-20 15:14:12 /storage/categories/mFBDC0qHAnpfmlGkcsrEYqdxIdSJWM0gqLtLwlGF.jpg  ~ 4.07ms
+[BACKEND]   2026-03-20 15:14:12 /storage/categories/OnUdoaxW61rmFA79rpOPLXdIWvYQqu3ez7wxXG3o.jpg  ~ 6.21ms
+[BACKEND]   2026-03-20 15:14:17 /api/me .................................... ~ 508.81ms
+[BACKEND]   2026-03-20 15:14:18 /api/categories ............................ ~ 509.63ms
+[BACKEND]   2026-03-20 15:14:19 /storage/categories/TeYw6rj1BX9vampWgqrpoaMGu70EF4PtVpU4QP4c.jpg  ~ 0.55ms
+[BACKEND]   2026-03-20 15:14:19 /storage/categories/mFBDC0qHAnpfmlGkcsrEYqdxIdSJWM0gqLtLwlGF.jpg  ~ 2.57ms
+[BACKEND]   2026-03-20 15:14:19 /storage/categories/OnUdoaxW61rmFA79rpOPLXdIWvYQqu3ez7wxXG3o.jpg  ~ 4.46ms
+[BACKEND]   2026-03-20 15:16:06 /api/categories ............................ ~ 508.92ms
+[BACKEND]   2026-03-20 15:16:06 /api/me .................................... ~ 524.25ms
+[BACKEND]   2026-03-20 15:16:06 /api/categories ............................ ~ 524.92ms
+[BACKEND]   2026-03-20 15:16:06 /api/me .................................... ~ 518.55ms
+[BACKEND]   2026-03-20 15:16:07 /api/me .................................... ~ 502.60ms
+[BACKEND]   2026-03-20 15:16:07 /storage/categories/TeYw6rj1BX9vampWgqrpoaMGu70EF4PtVpU4QP4c.jpg  ~ 570.10ms
+[BACKEND]   2026-03-20 15:16:07 /storage/categories/mFBDC0qHAnpfmlGkcsrEYqdxIdSJWM0gqLtLwlGF.jpg  ~ 552.12ms
+[BACKEND]   2026-03-20 15:16:07 /storage/categories/OnUdoaxW61rmFA79rpOPLXdIWvYQqu3ez7wxXG3o.jpg  ~ 553.95ms
+[BACKEND]   2026-03-20 15:16:07 /storage/categories/TeYw6rj1BX9vampWgqrpoaMGu70EF4PtVpU4QP4c.jpg  ~ 555.88ms
+[BACKEND]   2026-03-20 15:16:07 /storage/categories/mFBDC0qHAnpfmlGkcsrEYqdxIdSJWM0gqLtLwlGF.jpg  ~ 6.89ms
+[BACKEND]   2026-03-20 15:16:07 /storage/categories/OnUdoaxW61rmFA79rpOPLXdIWvYQqu3ez7wxXG3o.jpg  ~ 5.72ms
+[FRONTEND] powershell -NoProfile -Command "$ready = $false; while (-not $ready) { try { $client = New-Object System.Net.Sockets.TcpClient('127.0.0.1', 8000); $client.Close(); $ready = $true } catch { Start-Sleep -Milliseconds 250 } }; vite --port 5173 --strictPort" exited with code 1
+[BACKEND] powershell -NoProfile -Command "cd ../backend; php artisan serve --host=127.0.0.1 --port=8000 " exited with code 1

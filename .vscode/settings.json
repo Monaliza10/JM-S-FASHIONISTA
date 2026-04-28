@@ -1,0 +1,29 @@
+{
+  "css.lint.unknownAtRules": "ignore",
+  "scss.lint.unknownAtRules": "ignore",
+  "less.lint.unknownAtRules": "ignore",
+  "files.associations": {
+    "*.css": "tailwindcss",
+    "*.scss": "tailwindcss"
+  },
+  "files.exclude": {
+    "backend/vendor": true,
+    "backend/storage": true,
+    "backend/tests": true,
+    "frontend/node_modules": true
+  },
+  "search.exclude": {
+    "backend/vendor": true,
+    "backend/storage": true,
+    "backend/tests": true,
+    "frontend/node_modules": true
+  },
+  "intelephense.files.exclude": [
+    "**/vendor/**",
+    "**/storage/**",
+    "**/node_modules/**"
+  ],
+  "intelephense.diagnostics.undefinedClassSymbols": false,
+  "intelephense.diagnostics.undefinedFunctionSymbols": false,
+  "intelephense.diagnostics.undefinedConstantSymbols": false
+}

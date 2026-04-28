@@ -1,0 +1,11 @@
+{
+  "name": "websytemfinaknajud",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix frontend run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
+
